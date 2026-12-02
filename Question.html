@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Class Questions</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+        --border: #334155;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      background: var(--bg);
+      color: var(--text);
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2.2rem;
+      color: var(--accent);
+    }
+    header p {
+      margin: 0;
+      color: var(--muted);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 32px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    }
+    ol {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      counter-reset: question;
+    }
+    li {
+      counter-increment: question;
+      position: relative;
+      padding: 18px 18px 18px 64px;
+      margin-bottom: 14px;
+      border-radius: 10px;
+      background: var(--bg);
+    }
+    li:last-child { margin-bottom: 0; }
+    li::before {
+      content: counter(question);
+      position: absolute;
+      left: 18px;
+      top: 18px;
+      width: 32px;
+      height: 32px;
+      line-height: 32px;
+      text-align: center;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    @media (max-width: 480px) {
+      .card { padding: 20px; }
+      li { padding-left: 58px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>My Questions for Class</h1>
+      <p>Questions about web design, how the web works, and databases</p>
+    </header>
+    <main class="card">
+      <ol>
+        <li>How can I learn more about interactive and animated web design, and where should I start?</li>
+        <li>What does a port error mean, like when I see something about HTTPS, and how does a website load in the browser?</li>
+        <li>I'm still confused about the different types of databases. How do they work with websites over the internet?</li>
+        <li>What is one web design idea I know well that I could share with the class?</li>
+        <li>How do interactive animations on websites actually work, and what should I learn first to build them?</li>
+      </ol>
+    </main>
+    <footer>
+      From: <a href="https://github.com/RollanoKristopher" target="_blank" rel="noopener"> Kristopher Rj L. Rollano BSIT32A1</a>
+    </footer>
+  </div>
+</body>
+</html>
